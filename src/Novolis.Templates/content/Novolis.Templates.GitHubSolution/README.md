@@ -29,4 +29,4 @@ dotnet build
 2. Add a `README.md` next to each packable `.csproj` and set `PackageReadmeFile`.
 3. Document public API with XML comments before removing transitional `CS1591` suppressions — see [documentation policy](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/documentation-policy.md).
 
-Packages restore from **nuget.org** and **GitHub Packages** only (`Novolis.*` at `2026.1.*`).
+Packages restore from **nuget.org** and **GitHub Packages** only (`Novolis.*` at `2027.0.*`).
