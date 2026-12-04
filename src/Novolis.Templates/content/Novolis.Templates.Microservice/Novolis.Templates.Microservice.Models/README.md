@@ -18,6 +18,6 @@ See [Distributed Services Architectural Guideline](https://github.com/Novolis-Pl
 dotnet add package Novolis.Templates.Microservice.Models
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 

@@ -7,7 +7,7 @@ GitHub-oriented repository scaffold for a **packable .NET library or tool** (`do
 | Item | Purpose |
 |------|---------|
 | `Novolis.Templates.GitHubSolution.sln` | Empty solution (add projects next) |
-| `Directory.Build.props` / `.targets` | `net10.0`, packable defaults, artifacts layout, SourceLink |
+| `Directory.Build.props` / `.targets` | `net11.0`, packable defaults, artifacts layout, SourceLink |
 | `build/version.json` + `version.props` | CalVer package versioning |
 | `build/Novolis.Documentation.props` | README + XML doc policy for packable projects |
 | `nuget.config` | nuget.org + GitHub Packages (`Novolis.*`) |

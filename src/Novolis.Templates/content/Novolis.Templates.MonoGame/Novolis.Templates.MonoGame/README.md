@@ -34,7 +34,7 @@ If you publish this project as a NuGet package, replace this README with package
 dotnet add package Your.PackageId
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), MonoGame platform workload.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), MonoGame platform workload.
 
 ## Install
 
@@ -42,6 +42,6 @@ dotnet add package Your.PackageId
 dotnet add package Novolis.Templates.MonoGame
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 

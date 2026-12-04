@@ -16,7 +16,7 @@ Packable as a NuGet library:
 dotnet add package Your.PackageId
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), Avalonia 12.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), Avalonia 12.
 
 Replace this README with Install/API docs before publishing — see [documentation policy](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/documentation-policy.md).
 
@@ -26,6 +26,6 @@ Replace this README with Install/API docs before publishing — see [documentati
 dotnet add package Novolis.Templates.NoXaml.Avalonia.Solution.Controls
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 

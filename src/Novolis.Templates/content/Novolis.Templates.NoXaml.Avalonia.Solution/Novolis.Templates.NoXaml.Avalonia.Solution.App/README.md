@@ -27,6 +27,6 @@ References: `.Core`, `.Controls`, `.Models`.
 dotnet add package Novolis.Templates.NoXaml.Avalonia.Solution.App
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 
